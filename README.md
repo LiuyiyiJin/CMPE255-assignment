@@ -17,3 +17,45 @@
 ### 4. Introduction to Matplotlib
 - Colab: https://colab.research.google.com/drive/1gizYuxaK_7vicrKaHhx95tr3QX2iq1mC
 - YouTube: https://youtu.be/eGHAgyx0lyk
+
+### 5. Basic Linear Algebra 1
+- Colab: https://colab.research.google.com/drive/1tGAEUJ8PNTlX5gx2Ersve2Niy_SXlm1T
+- YouTube: https://youtu.be/4DdXIa4lmlo
+
+### 6. Basic Linear Algebra 2
+- Colab: https://colab.research.google.com/drive/1dob8StrXWeNGBhmAb3pnKpafFF8aqYtC
+- YouTube: https://youtu.be/I3ven6dZCg4
+
+### 7. Basic Linear Algebra 3
+- Colab: https://colab.research.google.com/drive/1j_usO4_fSNnl3F-rrQxC3Ec793coVZtX
+- YouTube: https://youtu.be/-U96iH3KstU
+
+### 8. Introduction to Probability
+- Colab: https://colab.research.google.com/drive/1uTmDt3zqLhMZLkxgid4D3HPkewnbhlrF
+- YouTube: https://youtu.be/V9T7Hnb4Z0I
+
+### 9. Introduction to Statistics
+- Colab: https://colab.research.google.com/drive/1dNjn5Le3hedSmJ_cC-xMf-fUNPGmjvi7
+- YouTube: https://youtu.be/WsoiOUmUbxY
+
+### 10. Data Science Related Probability and Statistics 1
+- Colab: https://colab.research.google.com/drive/15G4kh4Gn7OO23b80as2DbTRmsc92LNO4
+- YouTube: https://youtu.be/bLQl-RPkCLo
+
+### 11. Data Science Related Probability and Statistics 2
+- Colab: https://colab.research.google.com/drive/1jsZKuB7fbBAd8e5I5ROzRL-jD4YAIq_6
+
+### 12. Data Science Related Probability and Statistics 3
+- Colab: https://colab.research.google.com/drive/1et1xLnPMmGfRh1-iO1_MU5pt-PHgsnmn
+
+### 13. Introduction to Calculus 1
+- Colab: https://colab.research.google.com/drive/1xoExnDpyNIpml27KcZm9uoEMS4vGHUYF
+
+### 14. Introduction to Calculus 2
+- Colab: https://colab.research.google.com/drive/1pgJBBOnpV8BGr45RPszi0J0bwj_QVSek
+
+### 15. Introduction to Calculus 3
+- Colab: https://colab.research.google.com/drive/1rVC7bU3uKqiGFH5JZ3tkQMeiZWRgEqAd
+
+### 16. Introduction to Foundations of Learning
+- Colab: https://colab.research.google.com/drive/1SMa57TQhy1jydwFFmTsLzGmQTxQaJzB4
